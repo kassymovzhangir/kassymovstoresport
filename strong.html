@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KassymovStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<script src="script.js"></script>
+<script src="subscribe.js"></script>
+<script src="login.js"></script>
+<script src="register.js"></script>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <h1 style="color:white">Kassymov</h1><h1 style="color:grey">Store</h1>
+        </div>  
+        <nav>
+           <ul>
+            <a href="#catalog"><li>Каталог</li></a>
+            <a href="#about"><li>О нас</li></a>
+            <a href="#catalog"><li>Преимущество</li></a>
+            <a href="#contacts"><li>Контакты</li></a>
+                <i class="fa-solid fa-cart-shopping" style="text-align: center;font-size:35px;color:white;"id="buy"></i>
+           </ul> 
+        </nav>
+        <div class="register">
+            <button class="regplus"onclick="login()">Войти</button>
+            <button class="regplus"onclick="openregister()">Регистрация</button>
+        </div>
+    </div>
+    <div class="window"id="openlog">
+        <div class="closeall" style="display:flex;justify-content:right;align-items: center;">
+        <button id="close" style="font-size:23px;height:35px;"onclick="closeLog()">Закрыть</button>
+        </div>
+        <h1 style="color:white">Вход в KassymovStore</h1>
+        <input type="email" placeholder="Введите email"class="input"id="emaildlog">
+        <input type="password"placeholder="Напишите пароль"class="input"id="passwordlog">
+        <label style="font-size:23px;height:35px;color:white"><input type="checkbox">Запомнить меня</label>
+        <button class="button-log" onclick="checkLogin()">Войти</button>
+        </div>
+        <div class="window" id="register">
+        <div class="closeall" style="display:flex;justify-content:right;align-items: center;">
+        <button id="close" style="font-size:23px;height:35px;"onclick="closeReg()">Закрыть</button>
+        </div>
+        <h1 style="color:white">Регистраиця</h1>
+        <input type="text" class= "input"placeholder="Введите имя" id="nameReg">
+        <input type="email" placeholder="Введите email"class="input"id="emailreg">
+        <input type="password" class="input" placeholder="Введите пароль" id="regPassword">
+           <button class="button-log" onclick="checkRegister()">Зарегистрироваться</button>
+    </div>
+    <main>
+        <div class="background-shop">
+            <div class="text">
+            <h1 style="text-align: center;font-size:65px;color:white;">Спортивные тренажёры</h1> 
+            </div>
+            <p style="text-align: center;font-size:25px;color:white">Тренируйтесь дома с регулируемыми гантелями. Удобно, надежно и эффективно для набора силы и поддержания формы.</p>
+            <div class="two-things">
+            <button class="aboput-shop"onclick="window.location.href='#about'">О магазине</button>
+        </div>
+        </div>  
+    </main>
+    <h1 style="text-align: center;font-size:47px;color:white"id="catalog">Рекомендуемые Спортивные товары</h1>
+    <div class="buttons-departments">
+        <a href="index.html"><button class="department">Все</button></a>
+        <a href="cardio.html"><div class="department">Кардио</div></a>
+        <a href="strong.html"><div class="department"style="background-color:gold;color:black;border:2px solid gold">Силовые</div></a>
+        <a href="box.html"><div class="department">Бокс</div></a>
+    </div><br> 
+    <section >
+        <div class="simulator">
+            <img height="296px" width="100%" src="https://strongpeople.kz/wa-data/public/shop/products/68/62/16268/images/77695/77695.970.jpg"alt="simulator">
+            <h4 style="color:white">Силовые</h4>
+            <h1 style="color:white"> Регулируемые гантели</h1>
+            <h2 style="color:white">34 556 ₸</h2>
+            <h2 style=color:gold>★★★★★</h2>
+            <div class="button-buy">
+                <button class="addtocard"onclick="addtocard()">Добавить в корзину</button>
+            </div>
+        </div>
+        <div class="simulator">
+            <img height="296px" width="100%" src="https://images.satu.kz/127982718_skamya-pod-shtangu.jpg"alt="simulator">
+            <h4 style="color:white">Силовые</h4>
+            <h1 style="color:white"> Скамья для жима</h1>
+            <h2 style="color:white">225 127 ₸</h2>
+            <h2 style=color:gold>★★★★★</h2>
+            <div class="button-buy">
+                <button class="addtocard"onclick="addtocard()">Добавить в корзину</button>
+            </div>
+        </div>
+        <div class="simulator">
+            <img height="296px" width="100%" src="https://images.satu.kz/160256157_w1280_h640_160256157.jpg"alt="simulator">
+            <h4 style="color:white">Силовые</h4>
+            <h1 style="color:white">Силовая рама</h1>
+            <h2 style="color:white">121 555 ₸</h2>
+            <h2 style=color:gold>★★★★★</h2>
+            <div class="button-buy">
+                <button class="addtocard"onclick="addtocard()">Добавить в корзину</button>
+            </div>
+        </div>
+    </section><br><br>
+    <section>
+        <div class="simulator">
+            <img height="296px" width="100%" src="https://strongpeople.kz/wa-data/public/shop/products/06/40/14006/images/62686/62686.970.png"alt="simulator">
+            <h4 style="color:white">Силовые</h4>
+            <h1 style="color:white">Стойка для приседаний</h1>
+            <h2 style="color:white">329 900 ₸</h2>
+            <h2 style=color:gold>★★★★★</h2>
+            <div class="button-buy">
+                <button class="addtocard"onclick="addtocard()">Добавить в корзину</button>
+            </div>
+        </div>
+        <div class="simulator">
+            <img height="296px" width="100%" src="https://strongpeople.kz/wa-data/public/shop/products/50/64/16450/images/79528/79528.970.jpg"alt="simulator">
+            <h4 style="color:white">Силовые</h4>
+            <h1 style="color:white"> Олимпийские диски</h1>
+            <h2 style="color:white">179 990 ₸</h2>
+            <h2 style=color:gold>★★★★★</h2>
+            <div class="button-buy">
+                <button class="addtocard"onclick="addtocard()">Добавить в корзину</button>
+            </div>
+        </div>
+        <div class="simulator">
+            <img height="296px" width="100%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvXsWLOpI9DuwMgQMNiYKtJDBGUtZbtZ9PDw2ujUqed5aIhbyu6Dpvat0&s=10"alt="simulator">
+            <h4 style="color:white">Силовые</h4>
+            <h1 style="color:white">Турник настенный</h1>
+            <h2 style="color:white">39 990 ₸</h2>
+            <h2 style=color:gold>★★★★★</h2>
+            <div class="button-buy">
+                <button class="addtocard"onclick="addtocard()">Добавить в корзину</button>
+            </div>
+        </div>
+        </div>
+    </section><br><br><br>
+    <div class="chooseandiscount">
+        <div class="text-shop">
+            <h2>Используйте специальное приложение</h2>
+            <h2>Получите скидку 10% на первый заказ</h2>
+            <h2>Зарегистрируйтесь в KassymovStore и получите скидку 10% на первую покупку. Покупайте спортивные товары по выгодным ценам уже сегодня.</h2>
+        </div>
+        <div class="button-discountdper">
+            
+        <button class="discount-choose"onclick="window.location.href=`#catalog`">Выбрать скидку</button>
+    </div>
+    </div>
+    <div class="about-second">
+        <div class="image-sport">
+            <img width="789px" height="623px"src="https://grizly.club/uploads/posts/2022-12/1670982448_grizly-club-p-kachok-png-1.jpg"alt="sport">
+        </div>
+        <div class="text-internet">
+            <h1 style="text-align:center;color:gold" id="about">О Нас</h1>
+            <h2 style="text-align:center;width:789px;color:white;font-size:33px">Добро пожаловать в <strong>KassymovStore</strong> — интернет-магазин спортивных товаров для активного образа жизни. Мы предлагаем качественное оборудование для домашних и профессиональных тренировок: кардиотренажёры, силовой инвентарь, товары для бокса и фитнеса.
+Наша цель — помочь каждому клиенту сделать тренировки комфортными, эффективными и доступными.</h2>
+<h1 style="color:gold;text-align:center;font-size:26px">Демонстрационные данные</h1>
+<div class="analyticsm">
+    <div class="analytics-team">
+        <h3>Количество покупателей</h3>
+        <p style="color:gold">1 250</p>
+    </div>
+    <div class="analytics-team">
+        <h3>Новые поккупатели</h3>
+        <p style="color:gold">320</p>
+    </div>
+    <div class="analytics-team">
+        <h3>Повторные покупки</h3>
+         <p style="color:gold">68%</p>
+    </div>
+    <div class="analytics-team">
+        <h3>Средний чек</h3>
+        <p style="color:gold">45 000 ₸</p>
+    </div>
+</div>
+</div>
+        </div>
+    </div><br>
+    <div class="news">
+    <form>
+        <div class="info">
+        <h2 style="color:gold;font-size:24px">Подпишитесь на новости</h2>
+         <p style="color:gold;font-size:24px">Узнавайте первыми о новых коллекциях.</p>
+        </div> 
+        <input type="text"placeholder="Напишите email" id="email"class="email">
+        <input type="button" value="Подписаться"class="button-add"onclick="subscribe()">
+    </form>
+    </div><br>
+    <footer>
+        <div class="footer-group"id="contacts">
+            <h1 style="text-align: center;font-size:45px;color:white">Контакты</h1>
+            <p style="text-align: center;font-size:25px;color:white">📍 Алматы, Казахстан</p>
+            <a href="tel:8 777 298 96 01"><p style="text-align: center;font-size:25px;color:white">📞 8 777 298 96 01</p></a>
+            <a href="mailto:info@kassymovstore.kz"><p style="text-align: center;font-size:25px;color:white">✉ info@kassymovstore.kz</p></a>
+            <p style="text-align: center;font-size:25px;color:white">Пн–Вс: 09:00–21:00</p>
+            <h1 style="text-align: center;font-size:25px;color:white">© 2026 KassymovStore. Все права защищены.</h1>
+        </div>
+    </footer>
+</body>
+</html>
